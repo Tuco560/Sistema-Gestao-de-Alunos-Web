@@ -1,0 +1,17 @@
+
+{
+    "name": "tuco/sistema-gestao-alunos",
+    "description": "Sistema Web de Gestão de Alunos",
+    "type": "project",
+    "require-dev": {
+        "phpunit/phpunit": "11.5.58"
+    },
+    "autoload": {
+        "files": [
+            "app/Helpers/Validacao.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

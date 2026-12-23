@@ -1,0 +1,400 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f8;
+    color: #333;
+}
+
+/* =====================================
+   TELA DE LOGIN
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 380px;
+    max-width: 95%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.login-header {
+    background: #102b4e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.login-header h1 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    color: #d5e3f2;
+    font-size: 13px;
+}
+
+.login-form {
+    padding: 30px;
+}
+
+.login-form p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    background: #174a7e;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #102b4e;
+}
+
+/* =====================================
+   TELA DE CADASTRO
+===================================== */
+
+.cadastro-page {
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.cadastro-container {
+    width: 650px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.cadastro-header {
+    background: #102b4e;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.cadastro-header h1 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.cadastro-header p {
+    color: #d5e3f2;
+    font-size: 13px;
+}
+
+.cadastro-form {
+    padding: 30px;
+}
+
+.cadastro-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.cadastro-form input,
+.cadastro-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    background: white;
+    color: #333;
+}
+
+.cadastro-form input:focus,
+.cadastro-form select:focus {
+    outline: none;
+    border-color: #174a7e;
+    box-shadow: 0 0 4px rgba(23,74,126,0.2);
+}
+
+.cadastro-form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    background: #174a7e;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cadastro-form button:hover {
+    background: #102b4e;
+}
+
+.cadastro-form a {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #174a7e;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cadastro-form a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .cadastro-page {
+        padding: 15px 10px;
+    }
+
+    .cadastro-form {
+        padding: 20px;
+    }
+
+    .cadastro-header h1 {
+        font-size: 20px;
+    }
+
+    .login-container {
+        width: 100%;
+    }
+}
+
+.btn-cadastro {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #ffffff;
+    color: #174a7e;
+    border: 2px solid #174a7e;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-cadastro:hover {
+    background: #174a7e;
+    color: white;
+}
+
+
+/* LISTAGEM DE ALUNOS */
+
+.alunos-page {
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.alunos-container {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.alunos-header {
+    background: #102b4e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.alunos-header p {
+    color: #d5e3f2;
+    margin-top: 8px;
+}
+
+.alunos-content {
+    padding: 25px;
+}
+
+.alunos-topo {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.pesquisa-form {
+    display: flex;
+    gap: 8px;
+    flex: 1;
+}
+
+.pesquisa-form input {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.pesquisa-form button,
+.btn-novo-aluno {
+    padding: 12px 18px;
+    background: #174a7e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-novo-aluno {
+    background: #198754;
+}
+
+.total-alunos {
+    margin-bottom: 15px;
+    color: #555;
+    font-weight: bold;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabela-alunos {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.tabela-alunos th,
+.tabela-alunos td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabela-alunos th {
+    background: #102b4e;
+    color: white;
+}
+
+.tabela-alunos tr:nth-child(even) {
+    background: #f3f5f8;
+}
+
+.voltar-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #174a7e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .alunos-content {
+        padding: 15px;
+    }
+
+    .pesquisa-form {
+        width: 100%;
+    }
+
+    .btn-novo-aluno {
+        text-align: center;
+    }
+}
+
+.btn-editar {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.btn-editar:hover {
+    background: #1d4ed8;
+}
+
+.btn-eliminar {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-eliminar:hover {
+    background: #991b1b;
+}

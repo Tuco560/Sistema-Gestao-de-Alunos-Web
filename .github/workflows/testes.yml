@@ -1,0 +1,31 @@
+
+name: Testes do Sistema de Gestão de Alunos
+
+on:
+  push:
+    branches: [ main ]
+
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  testes:
+    name: Executar testes PHPUnit
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter código do GitHub
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo, pdo_mysql
+          coverage: none
+
+      - name: Instalar dependências
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Executar testes
+        run: composer test

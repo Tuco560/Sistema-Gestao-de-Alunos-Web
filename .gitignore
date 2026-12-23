@@ -1,0 +1,12 @@
+﻿# Dependências
+/vendor/
+
+# Cache PHPUnit
+.phpunit.result.cache
+
+# Ficheiros temporários
+*.log
+*.tmp
+
+# Configurações locais
+.env
